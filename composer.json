@@ -1,0 +1,19 @@
+{
+    "name": "andreapeverelli/phx",
+    "description": "A frontend UI components collection for PHP",
+    "version": "0.0.1-alpha",
+    "type": "library",
+    "license": "GPL-3.0",
+    "autoload": {
+        "psr-4": {
+            "AndreaPeverelli\\Phx\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Andrea Peverelli",
+            "email": "ndrpeverelli@gmail.com"
+        }
+    ],
+    "require": {}
+}
